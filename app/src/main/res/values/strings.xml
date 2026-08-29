@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">点记</string>
+    <string name="notification_listener_label">支付通知捕获</string>
+    <string name="tile_label">记一笔</string>
+    <string name="widget_description">快速记一笔支出</string>
+
+    <string name="channel_confirm_name">确认记账</string>
+    <string name="channel_confirm_desc">捕获到支付后提示你确认，点一下入账</string>
+    <string name="channel_budget_name">预算提醒</string>
+    <string name="channel_budget_desc">预算接近或超出时提醒</string>
+</resources>

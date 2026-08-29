@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+      Compose 负责全部配色，这里只需要一个不带 ActionBar 的宿主主题。
+      刻意用 android: 平台主题，避免为了一个 XML 样式引入 material 组件库依赖。
+    -->
+    <style name="Theme.MoneyBook" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/window_background</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+    </style>
+
+    <!-- 快速记账页：半透明浮层，点一下就走，不进最近任务 -->
+    <style name="Theme.MoneyBook.Transparent" parent="Theme.MoneyBook">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowAnimationStyle">@android:style/Animation.Dialog</item>
+        <item name="android:backgroundDimEnabled">true</item>
+    </style>
+</resources>
